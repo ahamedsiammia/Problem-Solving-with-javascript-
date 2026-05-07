@@ -136,25 +136,5 @@ I have written **4 blog posts** (2 selected for evaluation) covering the followi
 
 ---
 
-## How to use this repository
-
-1. Clone the repository:
-   ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
-   ```
-2. Install dependencies (if any `package.json` exists):
-   ```bash
-   npm install
-   ```
-3. Run TypeScript files:
-   ```bash
-   npx ts-node src/problem-1.ts
-   # or compile and run:
-   npx tsc
-   node dist/problem-1.js
-   ```
-
----
 
 Happy coding and learning TypeScript! 🚀
