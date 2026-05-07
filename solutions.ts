@@ -1,53 +1,34 @@
-// Problem 1 
-
 const filterEvenNumbers=(numbers:number[])=>{
     const result = numbers.filter(number => number%2 === 0);
-    console.log(result);
+    return result;
 };
 
-filterEvenNumbers([1, 2, 3, 4, 5, 6]);
 
 
-// Problem 2 
 
 const reverseString =(string:string)=>{
     const result = string.split("").reverse().join("");
-    console.log(result);
+    return `"${result}"`
 };
 
-reverseString("typescript");
 
-
-// Problem 3 
-
-type StringOrNumber = string | number;
-
-const checkType =(input : StringOrNumber)=>{
+const checkType =(input : string | number)=>{
     if(typeof input === "string"){
-        console.log("String");
+        return `"String"`
     }
     else if(typeof input === "number"){
-        console.log("Number");
+        return `"Number"`
     }
 };
 
-checkType("Hello");
-checkType(42);
 
-
-// Problem 4 
 
 const getProperty =<userObject>(user:userObject , userKey: keyof userObject)=>{
-    console.log(user[userKey]);
+    return (user[userKey]);
 };
 
-const user = { id: 1, name: "John Doe", age: 21 };
-
-getProperty(user, "name");
 
 
-
-// Problem 5
 interface Book {
     title: string;
     author:string;
@@ -56,14 +37,11 @@ interface Book {
 
 const toggleReadStatus =(user:Book)=>{
     const result = {...user,isRead: true};
-    console.log(result);
+    return result
 };
 
-const myBook = { title: "TypeScript Guide", author: "Jane Doe", publishedYear: 2024 };
-toggleReadStatus(myBook);
 
 
-// Problem 6 
 class Person {
     name:string;
     age:number;
@@ -82,16 +60,13 @@ class Student extends Person{
     };
 
     getDetails(){
-        console.log(`"Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}`);
+        return `"Name: ${this.name}, Age: ${this.age}, Grade: ${this.grade}"`
     };
 };
 
-const student = new Student("Alice", 20, "A");
-student.getDetails();
 
 
 
-// Problem 7 
 const getIntersection=(array1:number[],array2:number[])=>{
 
     let commonNumber:number[] =[];
@@ -101,7 +76,6 @@ const getIntersection=(array1:number[],array2:number[])=>{
         commonNumber.push(number1)
       }
     })
-console.log(commonNumber);
+    return commonNumber
 };
 
-getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7])
